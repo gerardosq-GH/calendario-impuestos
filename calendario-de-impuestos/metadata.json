@@ -1,0 +1,8 @@
+{
+  "name": "Calendario de Impuestos",
+  "description": "Una aplicación para gestionar tus impuestos, registrar fechas de vencimiento, visualizarlos en un calendario y calcular el total de tus obligaciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
